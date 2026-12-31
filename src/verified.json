@@ -1,0 +1,100 @@
+[
+  {
+    "Slug": "another-crabs-treasure-643c46",
+    "Title": "Another Crab's Treasure",
+    "Lang": "en-US",
+    "Discount": true,
+    "EndUtc": "2026-12-31T16:00:00Z"
+  },
+  {
+    "Slug": "pinlody-midnight-gold-0befd9",
+    "Title": "PInlody Midnight Gold",
+    "Lang": "en-US",
+    "Discount": true,
+    "EndUtc": "2027-01-09T01:28:00Z"
+  },
+  {
+    "Slug": "courier-of-the-dead-a4dcd9",
+    "Title": "Courier of the Dead",
+    "Lang": "en-US",
+    "Discount": true,
+    "EndUtc": "2027-01-03T23:00:00Z"
+  },
+  {
+    "Slug": "wondering-heart-411758",
+    "Title": "Wondering Heart",
+    "Lang": "en-US",
+    "Discount": true,
+    "EndUtc": "2027-01-09T01:27:00Z"
+  },
+  {
+    "Slug": "bunnyhop-a179fb",
+    "Title": "Bunnyhop",
+    "Lang": "en-US",
+    "Discount": true,
+    "EndUtc": "2026-12-31T22:00:00Z"
+  },
+  {
+    "Slug": "together-after-dark-fa0ce0",
+    "Title": "Together After Dark",
+    "Lang": "en-US",
+    "Discount": true,
+    "EndUtc": "2027-01-02T03:03:00Z"
+  },
+  {
+    "Slug": "two-skateboards-driving-simulator-c0ea1f",
+    "Title": "Two Skateboards Driving Simulator",
+    "Lang": "en-US",
+    "Discount": true,
+    "EndUtc": "2027-01-10T23:00:00Z"
+  },
+  {
+    "Slug": "fortnite",
+    "Title": "Fortnite",
+    "Lang": "en-US",
+    "Discount": false,
+    "EndUtc": null
+  },
+  {
+    "Slug": "rocket-league",
+    "Title": "Rocket League®",
+    "Lang": "en-US",
+    "Discount": false,
+    "EndUtc": null
+  },
+  {
+    "Slug": "genshin-impact",
+    "Title": "Genshin Impact",
+    "Lang": "en-US",
+    "Discount": false,
+    "EndUtc": null
+  },
+  {
+    "Slug": "fall-guys",
+    "Title": "Fall Guys",
+    "Lang": "en-US",
+    "Discount": false,
+    "EndUtc": null
+  },
+  {
+    "Slug": "brick-frenzy-0c7c7e",
+    "Title": "Brick Frenzy",
+    "Lang": "en-US",
+    "Discount": false,
+    "EndUtc": null
+  },
+  {
+    "Slug": "irl-9b1a94",
+    "Title": "IRL",
+    "Lang": "en-US",
+    "Discount": false,
+    "EndUtc": null
+  },
+  {
+    "Slug": "insects-infestation-718bdd",
+    "Title": "Insects Infestation",
+    "Lang": "en-US",
+    "Discount": false,
+    "EndUtc": null
+  }
+]

@@ -1,0 +1,84 @@
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="#E5080F18" KeyboardNavigation.TabNavigation="Cycle" FocusManager.IsFocusScope="True">
+ <Grid.Resources>
+  <Style TargetType="TextBlock" x:Key="Body">
+   <Setter Property="TextWrapping" Value="Wrap"/><Setter Property="Foreground" Value="#C4D3E7"/>
+   <Setter Property="LineHeight" Value="22"/><Setter Property="FontSize" Value="14"/>
+  </Style>
+  <Style TargetType="TextBlock" x:Key="Number">
+   <Setter Property="Foreground" Value="#78EAC3"/><Setter Property="FontFamily" Value="Segoe UI"/>
+   <Setter Property="FontSize" Value="15"/><Setter Property="FontWeight" Value="Bold"/>
+  </Style>
+ </Grid.Resources>
+ <Border HorizontalAlignment="Center" VerticalAlignment="Center" Width="654" Margin="12"
+         Background="#141F2E" CornerRadius="18" BorderThickness="1" BorderBrush="#395460">
+  <Grid>
+   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <Border CornerRadius="17,17,0,0" Padding="29,23,24,22" ClipToBounds="True">
+    <Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#183C42" Offset="0"/><GradientStop Color="#1B3049" Offset="1"/></LinearGradientBrush></Border.Background>
+    <Grid>
+     <Canvas Width="130" Height="87" HorizontalAlignment="Right" IsHitTestVisible="False">
+      <Ellipse Width="114" Height="49" Canvas.Top="21" Canvas.Left="9" Stroke="#659494" StrokeThickness="1.2" RenderTransformOrigin=".5,.5"><Ellipse.RenderTransform><RotateTransform Angle="-29"/></Ellipse.RenderTransform></Ellipse>
+      <Ellipse Width="9" Height="9" Canvas.Top="58" Canvas.Left="20" Fill="#9CAEFF"/>
+      <Ellipse Width="6" Height="6" Canvas.Top="15" Canvas.Left="105" Fill="#A1FFE1"/>
+      <Path Data="M 6 20 H 59 V 32 H 6 Z M 10 32 V 59 H 55 V 32 M 32 20 V 59 M 32 20 C 23 -4 9 0 13 12 Q 16 20 32 20 C 42 -4 56 0 51 12 Q 48 20 32 20" Stroke="#8DF7CD" StrokeThickness="3.6" StrokeLineJoin="Round" Canvas.Top="12" Canvas.Left="33" RenderTransformOrigin=".5,.5"><Path.RenderTransform><RotateTransform Angle="10"/></Path.RenderTransform></Path>
+      <Path Data="M 0 6 H 12 M 6 0 V 12" Stroke="#E5FAFF" StrokeThickness="2" Canvas.Left="13" Canvas.Top="8"/>
+     </Canvas>
+     <StackPanel>
+      <TextBlock Text="免费游戏助手    /    4.0.1    /    非官方" FontSize="13" Foreground="#90EDD5" FontWeight="SemiBold"/>
+      <TextBlock Name="GuideTitle" Text="先浏览，再决定是否领取" Margin="0,6,0,2" FontWeight="Bold" FontSize="25" Foreground="#F5FBFF"/>
+      <TextBlock Text="适用于 Epic 游戏商城。只加入游戏库，不下载或安装游戏。" Foreground="#C8DBE9" FontSize="14"/>
+     </StackPanel>
+    </Grid>
+   </Border>
+   <ScrollViewer Name="GuideScroll" Grid.Row="1" VerticalScrollBarVisibility="Auto" MaxHeight="370" Padding="29,15,25,10">
+    <StackPanel>
+     <StackPanel Name="Basics">
+      <Grid Margin="0,4,0,12">
+       <Grid.ColumnDefinitions><ColumnDefinition Width="37"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+       <TextBlock Style="{StaticResource Number}" Text="01"/>
+       <StackPanel Grid.Column="1"><TextBlock FontSize="16" FontWeight="SemiBold" Text="不用登录也能浏览"/>
+        <TextBlock Style="{StaticResource Body}" Margin="0,3,0,0" Text="目录含每周赠送、其他限时优惠及长期免费游戏。联网后获取最新活动，地区和价格以你的账号页面为准。"/>
+       </StackPanel>
+      </Grid>
+      <Grid Margin="0,0,0,12">
+       <Grid.ColumnDefinitions><ColumnDefinition Width="37"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+       <TextBlock Style="{StaticResource Number}" Text="02"/>
+       <StackPanel Grid.Column="1"><TextBlock FontSize="16" FontWeight="SemiBold" Text="想领取时，先确认 Epic 账号"/>
+        <TextBlock Style="{StaticResource Body}" Margin="0,3,0,0" Text="在助手内的 Epic 官方页面登录。可单款核价，也可按筛选结果批量处理。已拥有和明确受限的游戏会跳过。"/>
+       </StackPanel>
+      </Grid>
+      <Grid Margin="0,0,0,12">
+       <Grid.ColumnDefinitions><ColumnDefinition Width="37"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+       <TextBlock Style="{StaticResource Number}" Text="03"/>
+       <StackPanel Grid.Column="1"><TextBlock FontSize="16" FontWeight="SemiBold" Text="自动领取默认关闭"/>
+        <TextBlock Style="{StaticResource Body}" Margin="0,3,0,0" Text="主动开启后可自动提交零元订单。第三方工具存在账号受限、识别错误或漏领风险。验证和协议需本人处理。"/>
+       </StackPanel>
+      </Grid>
+      <Border Background="#1E3041" Padding="13,9" CornerRadius="8">
+       <TextBlock Style="{StaticResource Body}" FontSize="13" Text="联网会访问 Epic 商城和图片服务。本机保留登录会话与领取记录，升级会沿用旧记录。请勿分享个人数据目录。"/>
+      </Border>
+     </StackPanel>
+     <StackPanel Name="Privacy" Visibility="Collapsed">
+      <TextBlock FontSize="16" FontWeight="SemiBold" Text="哪些信息会联网？"/>
+      <TextBlock Margin="0,5,0,14" Style="{StaticResource Body}" Text="助手向 Epic 请求公开游戏列表、地区和语言对应的活动及封面。内置浏览器由 WebView2 提供，商城可加载其第三方资源。登录和订单由 Epic 页面处理，服务方能接收请求和设备信息。助手没有自建账号服务器或统计上报。"/>
+      <TextBlock FontSize="16" FontWeight="SemiBold" Text="哪些信息会保留？"/>
+      <TextBlock Margin="0,5,0,14" Style="{StaticResource Body}" Text="本机保存登录会话、商品状态、最近 250 条操作记录、重试时间与目录缓存。助手不从启动器读取账号，也不要求粘贴登录凭证。换账号前请从「更多」清除登录和记录，公开目录缓存会保留。"/>
+      <TextBlock Margin="0,0,0,14" Style="{StaticResource Body}" Text="存放位置    %LOCALAPPDATA%\EpicGiftDesk" Foreground="#80ECCC"/>
+      <TextBlock FontSize="16" FontWeight="SemiBold" Text="领取有什么风险？"/>
+      <TextBlock Margin="0,5,0,14" Style="{StaticResource Body}" Text="这是个人开发的非官方工具，未获 Epic 背书。免费入库也是交易。商城规则、页面或价格可能变化，存在漏领、误识别与账号受限风险。请自行阅读适用条款。请勿向他人提供密码、验证码或 Cookie。"/>
+      <TextBlock FontSize="16" FontWeight="SemiBold" Text="怎样控制自动领取？"/>
+      <TextBlock Margin="0,5,0,8" Style="{StaticResource Body}" Text="两个开关独立生效，按类别处理本轮联网查到的游戏，不受搜索和分页影响。开启后立即检查，运行期间通常每 6 小时复查。关闭开关或退出可停止后续操作。已提交的订单无法由助手撤回。"/>
+     </StackPanel>
+     <TextBlock Name="GuideError" Visibility="Collapsed" TextWrapping="Wrap" Foreground="#FFD38D" Margin="0,9,0,0"/>
+    </StackPanel>
+   </ScrollViewer>
+   <DockPanel Grid.Row="2" LastChildFill="False" Margin="22,9,25,19">
+    <Button Name="GuideDetails" Content="隐私与风险说明" Style="{DynamicResource Ghost}"/>
+    <Button Name="GuideOnline" Content="联网刷新目录" Style="{DynamicResource Accent}" DockPanel.Dock="Right" Margin="10,0,0,0"/>
+    <Button Name="GuideOffline" Content="先离线浏览" DockPanel.Dock="Right"/>
+   </DockPanel>
+  </Grid>
+ </Border>
+</Grid>

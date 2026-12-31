@@ -1,0 +1,4 @@
+# Preserve the exact source bytes checked by src/SHA256.txt.
+src/** -text
+*.dll binary
+EpicGift401-SHA256.txt -text

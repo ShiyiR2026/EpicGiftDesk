@@ -1,0 +1,8 @@
+/src/bin/
+/src/obj/
+/src/checks/isolated-*/
+**/EpicGiftDesk/
+*.WebView2/
+*.user
+*.log
+.vs/
